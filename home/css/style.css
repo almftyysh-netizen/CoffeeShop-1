@@ -1,0 +1,166 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+
+}
+body{
+    padding: 0 5%;
+   background-image:
+   linear-gradient(to top,#00000026,#00000064)
+   ,url('../image/home-bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    height: 100vh;
+    
+}
+header{
+    
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 12%;
+    
+}
+
+.logo{
+   
+    width: 20%;
+
+}
+
+.logo h2{
+    font-size: 16px;
+}
+
+nav{
+    
+    width: 50%;
+}
+/* مسح النقاط*/
+nav ul{
+    list-style: none;
+    display: flex;
+    gap:50px ;
+    justify-content: end;
+}
+
+/*تحويل ال block الى inline*/
+nav ul li{
+ display: inline-block; 
+
+}
+nav ul li a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+
+}
+nav ul li{
+    transition: 0.5s;
+}
+
+nav ul li:hover{
+       transform: scale(1.5);
+}
+
+nav ul li a:hover{
+    color: rgb(120, 54, 8);
+  
+}
+
+.container{
+   
+    height: 88%;
+    display: flex;
+    align-items: center;
+}
+main{
+    
+    width: 60%;
+    display: flex;
+   flex-direction: column;
+    gap: 10px;
+    padding: 0 30px;
+}
+
+main h1{
+    font-size: 60px;
+}
+
+main p{
+    font-size: 18px;
+    line-height: 25px;
+    text-align: justify;
+}
+main button{
+    width: 35%;
+    color: black;
+    padding: 10px;
+    border-radius: 20px;
+    border: non3px solid #fff;;
+    font-weight: 600;
+    transition: 0.5s;
+
+}
+main button:hover{
+    background-color: transparent;
+    border: 3px solid #fff;
+    color: #fff;
+}
+aside{
+    
+    width: 40%;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+
+.card{
+    width: 200px;
+    height: 180px;
+   
+    border-radius: 20px;
+       background-size: cover;
+    background-position: center; 
+    transition: 0.5s;
+}
+
+.card:hover{
+       transform: translate(-10px);
+}
+
+
+.card1{
+    background-image: url('../image/card-1.jpg');
+}
+.card2{
+    background-image: url('../image/card-2.jpg');
+}
+.card3{
+    background-image: url('../image/card-3.jpg');
+}
+.card4{
+    background-image: url('../image/card-4.jpg');
+}
+
+@media (max-width:900px){
+    body{
+      .card1 .card2 .card3 .card4{
+        display: none;
+      }
+      .card1{
+        width: 100%;
+        
+      }
+      
+    }
+}
